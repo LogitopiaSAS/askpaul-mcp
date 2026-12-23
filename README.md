@@ -21,6 +21,7 @@ Connect Paul to **ChatGPT**, **Claude**, **OpenAI Codex**, **Mistral**, **Dust**
 | **Authentication** | OAuth 2.1 (PKCE `S256`, Dynamic Client Registration) |
 | **Protected Resource Metadata** | `https://askpaul.app/.well-known/oauth-protected-resource/api/mcp` |
 | **OAuth Server Metadata** | `https://askpaul.app/.well-known/oauth-authorization-server/api/mcp/oauth` |
+| **MCP Server Card (SEP-2127)** | `https://askpaul.app/.well-known/mcp/server-card.json` |
 | **Interactive UI** | Embedded MCP App visual slide canvas editor |
 
 > **Note:** Paul's MCP server is hosted remotely — there is no local binary to install or API key to paste manually. Authentication is handled via OAuth when you connect your assistant.
