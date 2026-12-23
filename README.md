@@ -119,7 +119,7 @@ These utilities run entirely in your browser on your own device:
 - **Plans & pricing:** [askpaul.app/en/pricing](https://askpaul.app/en/pricing) ([FR](https://askpaul.app/tarifs))
 - **Security & GDPR:** [askpaul.app/en/security](https://askpaul.app/en/security) ([FR](https://askpaul.app/securite))
 - **Glossary (PowerPoint, OOXML & MCP):** [askpaul.app/en/glossary](https://askpaul.app/en/glossary) ([FR](https://askpaul.app/glossaire) · [DE](https://askpaul.app/de/glossar))
-- **Publisher:** [Logitopia SAS](https://askpaul.app/en/about) — 35 rue Saint-Placide, 75006 Paris, France (SIREN 992 794 735)
+- **Publisher:** [Logitopia SAS](https://askpaul.app/en/about) (Paris, France)
 - **Contact:** [hello@logitopia.fr](mailto:hello@logitopia.fr)
 
 ## License
