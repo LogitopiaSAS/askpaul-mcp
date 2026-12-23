@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "app.askpaul/paul",
+  "title": "Paul — PowerPoint, Word & Excel MCP Server",
+  "description": "Remote OAuth MCP server and interactive MCP App for creating and editing native PowerPoint (.pptx) presentations in your corporate template, plus Word (.docx) and Excel (.xlsx) files.",
+  "websiteUrl": "https://askpaul.app/en/use-cases/ai-assistant",
+  "repository": {
+    "url": "https://github.com/LogitopiaSAS/askpaul-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://askpaul.app/api/mcp"
+    }
+  ]
+}
